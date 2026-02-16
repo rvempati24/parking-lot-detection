@@ -1,0 +1,5 @@
+tensorflow
+numpy
+scikit-image
+scikit-learn
+matplotlib
